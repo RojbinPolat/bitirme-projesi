@@ -1,0 +1,33 @@
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+venv311/
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Büyük / üretilen veriler
+data/raw/
+data/processed/
+models/
+*.npy
+
+# Yerel çalışma dosyaları
+*.db
+uploads/
+backend/tmp/
+
+# Büyük binary paketler
+*.whl

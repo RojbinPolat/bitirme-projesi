@@ -1,0 +1,14 @@
+venv/
+venv311/
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+data/raw/
+data/processed/
+models/
+verify_dlib.py
+test_cv2.py
+Thumbs.db
+*.npy
+*.json
